@@ -1,0 +1,29 @@
+{
+  "name": "interface-search-mcp",
+  "version": "0.1.0",
+  "description": "Local MCP server for indexing and searching Markdown interface documents.",
+  "type": "module",
+  "bin": {
+    "interface-search-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "refresh": "tsx src/cli.ts refresh",
+    "search": "tsx src/cli.ts search"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.20.1",
+    "minisearch": "^7.2.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

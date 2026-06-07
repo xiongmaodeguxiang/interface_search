@@ -1,0 +1,7 @@
+{
+  "docsDir": "./examples/docs",
+  "indexDir": "./.mcp-interface-index",
+  "autoPull": true,
+  "autoRefreshOnStart": true,
+  "defaultLimit": 5
+}
